@@ -1,0 +1,18 @@
+this is a sudoku solver meant to be fast
+
+how to use:
+./cudoku.exe --solve "puzzle_string"
+./cudoku.exe --solve -f sudoku.txt
+
+it can be in different formats such as:
+073090006/000020040/000005070/000680010/500000020/000004600/209000700/700100008/600000000
+
+800000000
+003600000
+070090200
+050007000
+000045700
+000100030
+001000068
+008500010
+090000400
